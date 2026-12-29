@@ -6,7 +6,7 @@
 - Student ID: 22445322
 - Course: DCIT 201 – Programming I
 - Programming Language: PHP
-- GitHub Repository: [](https://github.com/koteivangel16-sudo/dcit201-assignment2-php-22445322.git)
+- GitHub Repository:[View my GitHub Repository](https://github.com/koteivangel16-sudo/dcit201-assignment2-php-22445322)
 
 ---
 
